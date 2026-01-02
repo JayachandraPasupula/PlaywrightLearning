@@ -1,0 +1,69 @@
+{
+  "testUsers": {
+    "standard_user": {
+      "username": "standard_user",
+      "password": "secret_sauce"
+    },
+    "locked_out_user": {
+      "username": "locked_out_user",
+      "password": "secret_sauce"
+    },
+    "problem_user": {
+      "username": "problem_user",
+      "password": "secret_sauce"
+    },
+    "performance_glitch_user": {
+      "username": "performance_glitch_user",
+      "password": "secret_sauce"
+    }
+  },
+  "productNames": {
+    "BACKPACK": "Sauce Labs Backpack",
+    "BIKE_LIGHT": "Sauce Labs Bike Light",
+    "BOLT_SHIRT": "Sauce Labs Bolt T-Shirt",
+    "FLEECE_JACKET": "Sauce Labs Fleece Jacket",
+    "ONESIE": "Sauce Labs Onesie",
+    "T_SHIRT": "Test.allTheThings() T-Shirt (Red)"
+  },
+  "selectors": {
+    "login": {
+      "USERNAME_INPUT": "[data-test=\"username\"]",
+      "PASSWORD_INPUT": "[data-test=\"password\"]",
+      "LOGIN_BUTTON": "[data-test=\"login-button\"]",
+      "ERROR_MESSAGE": "[data-test=\"error\"]"
+    },
+    "inventory": {
+      "INVENTORY_CONTAINER": "[data-test=\"inventory-list\"]",
+      "INVENTORY_ITEM": "[data-test=\"inventory-item\"]",
+      "PRODUCT_NAME": "[data-test=\"inventory-item-name\"]",
+      "PRODUCT_PRICE": "[data-test=\"inventory-item-price\"]",
+      "ADD_TO_CART_BUTTON": "button[id*=\"add-to-cart\"]",
+      "REMOVE_BUTTON": "button[id*=\"remove\"]",
+      "SORT_DROPDOWN": "[data-test=\"product-sort-container\"]"
+    },
+    "cart": {
+      "CART_BADGE": "[data-test=\"shopping-cart-badge\"]",
+      "CART_LINK": "[data-test=\"shopping-cart-link\"]",
+      "CART_ITEM": "[data-test=\"cart-list\"]",
+      "CHECKOUT_BUTTON": "[data-test=\"checkout\"]",
+      "CONTINUE_SHOPPING": "[data-test=\"continue-shopping\"]"
+    },
+    "checkout": {
+      "FIRST_NAME_INPUT": "[data-test=\"firstName\"]",
+      "LAST_NAME_INPUT": "[data-test=\"lastName\"]",
+      "POSTAL_CODE_INPUT": "[data-test=\"postalCode\"]",
+      "CONTINUE_BUTTON": "[data-test=\"continue\"]",
+      "FINISH_BUTTON": "[data-test=\"finish\"]",
+      "CANCEL_BUTTON": "[data-test=\"cancel\"]"
+    },
+    "menu": {
+      "MENU_BUTTON": "[id=\"react-burger-menu-btn\"]",
+      "LOGOUT_LINK": "[data-test=\"logout-sidebar-link\"]"
+    }
+  },
+  "waitTimes": {
+    "SHORT": 2000,
+    "MEDIUM": 5000,
+    "LONG": 10000
+  }
+}

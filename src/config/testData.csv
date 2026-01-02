@@ -1,0 +1,38 @@
+type,name,value,description
+user,standard_user,standard_user:secret_sauce,Normal user account
+user,locked_out_user,locked_out_user:secret_sauce,Account that is locked out
+user,problem_user,problem_user:secret_sauce,User that experiences UI issues
+user,performance_glitch_user,performance_glitch_user:secret_sauce,User that experiences performance issues
+product,BACKPACK,Sauce Labs Backpack,Backpack product name
+product,BIKE_LIGHT,Sauce Labs Bike Light,Bike light product name
+product,BOLT_SHIRT,Sauce Labs Bolt T-Shirt,T-shirt product name
+product,FLEECE_JACKET,Sauce Labs Fleece Jacket,Fleece jacket product name
+product,ONESIE,Sauce Labs Onesie,Onesie product name
+product,T_SHIRT,Test.allTheThings() T-Shirt (Red),T-shirt variation product name
+selector,USERNAME_INPUT,[data-test="username"],Login page username input
+selector,PASSWORD_INPUT,[data-test="password"],Login page password input
+selector,LOGIN_BUTTON,[data-test="login-button"],Login page login button
+selector,ERROR_MESSAGE,[data-test="error"],Login page error message
+selector,INVENTORY_CONTAINER,[data-test="inventory-list"],Inventory page container
+selector,INVENTORY_ITEM,[data-test="inventory-item"],Inventory item element
+selector,PRODUCT_NAME,[data-test="inventory-item-name"],Product name element
+selector,PRODUCT_PRICE,[data-test="inventory-item-price"],Product price element
+selector,ADD_TO_CART_BUTTON,button[id*="add-to-cart"],Add to cart button
+selector,REMOVE_BUTTON,button[id*="remove"],Remove item button
+selector,SORT_DROPDOWN,[data-test="product-sort-container"],Product sort dropdown
+selector,CART_BADGE,[data-test="shopping-cart-badge"],Cart item count badge
+selector,CART_LINK,[data-test="shopping-cart-link"],Cart page link
+selector,CART_ITEM,[data-test="cart-list"],Cart item element
+selector,CHECKOUT_BUTTON,[data-test="checkout"],Checkout button
+selector,CONTINUE_SHOPPING,[data-test="continue-shopping"],Continue shopping button
+selector,FIRST_NAME_INPUT,[data-test="firstName"],Checkout first name input
+selector,LAST_NAME_INPUT,[data-test="lastName"],Checkout last name input
+selector,POSTAL_CODE_INPUT,[data-test="postalCode"],Checkout postal code input
+selector,CONTINUE_BUTTON,[data-test="continue"],Checkout continue button
+selector,FINISH_BUTTON,[data-test="finish"],Checkout finish button
+selector,CANCEL_BUTTON,[data-test="cancel"],Checkout cancel button
+selector,MENU_BUTTON,[id="react-burger-menu-btn"],Side menu button
+selector,LOGOUT_LINK,[data-test="logout-sidebar-link"],Logout menu link
+timeout,SHORT,2000,Short wait timeout in milliseconds
+timeout,MEDIUM,5000,Medium wait timeout in milliseconds
+timeout,LONG,10000,Long wait timeout in milliseconds
